@@ -1036,3 +1036,242 @@ body {
         font-size: 0.84rem;
     }
 }
+
+/* =========================================
+   Assignment 8: Testimonials, Contact & Footer
+   ========================================= */
+
+/* --- Testimonials --- */
+.testimonials-section {
+    padding: 80px 0;
+    background-color: var(--bg-parchment);
+    border-bottom: 1px solid var(--border-gold);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.testimonial-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-gold);
+    border-top: 4px solid var(--accent);
+    border-radius: var(--radius-lg);
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 22px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-smooth);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+}
+
+.testimonial-quote {
+    font-size: 0.96rem;
+    color: var(--text-main);
+    font-style: italic;
+    line-height: 1.65;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-top: 16px;
+    border-top: 1px solid #ECE6D5;
+}
+
+.author-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    color: var(--accent);
+    border: 1.5px solid var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.testimonial-author h3 {
+    font-size: 1.05rem;
+    margin-bottom: 2px;
+}
+
+.testimonial-author p {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+}
+
+/* --- Contact Section --- */
+.contact-section {
+    padding: 80px 0;
+    background-color: var(--bg-parchment-alt);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.contact-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-gold);
+    border-radius: var(--radius-lg);
+    padding: 28px 24px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-smooth);
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+}
+
+.contact-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--mint);
+    margin-bottom: 8px;
+}
+
+.contact-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.contact-text {
+    font-style: normal;
+    font-size: 0.94rem;
+    color: var(--text-muted);
+    line-height: 1.65;
+    word-break: break-word;
+}
+
+.contact-text a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+    transition: var(--transition-smooth);
+}
+
+.contact-text a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
+
+/* --- Footer --- */
+.site-footer {
+    background-color: var(--primary-dark);
+    color: var(--bg-parchment);
+    border-top: 4px solid var(--accent);
+    padding: 56px 0 24px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 36px;
+    padding-bottom: 36px;
+    border-bottom: 1px solid rgba(223, 207, 168, 0.2);
+}
+
+.footer-logo {
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--accent);
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+    font-size: 0.92rem;
+    color: #D2DDD7;
+    max-width: 380px;
+}
+
+.footer-links h4 {
+    color: var(--bg-parchment);
+    font-size: 1.05rem;
+    margin-bottom: 14px;
+}
+
+.footer-links ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links a,
+.footer-links span {
+    font-size: 0.92rem;
+    color: #D2DDD7;
+    text-decoration: none;
+    transition: var(--transition-smooth);
+}
+
+.footer-links a:hover {
+    color: var(--accent);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.86rem;
+    color: #AFC2B8;
+}
+
+/* --- Responsive Rules for Assignment 8 --- */
+@media (max-width: 900px) {
+    .testimonials-section,
+    .contact-section {
+        padding: 64px 0;
+    }
+
+    .testimonials-grid,
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .testimonials-section,
+    .contact-section {
+        padding: 48px 0;
+    }
+
+    .testimonials-grid,
+    .contact-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .site-footer {
+        padding: 44px 0 20px;
+    }
+}
