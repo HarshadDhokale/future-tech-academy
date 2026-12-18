@@ -788,3 +788,251 @@ img {
     gap: 16px;
     margin-top: 28px;
 }
+
+/* =========================================
+   Assignment 7: Responsive Web Design
+   Tested at: 1440px, 1024px, 768px, 425px, 375px
+   ========================================= */
+
+/* Prevent horizontal scrolling without breaking sticky navbar */
+body {
+    overflow-x: clip;
+}
+
+/* --- Small Desktop (<= 1024px) --- */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 2.45rem;
+    }
+
+    .hero-container,
+    .about-layout {
+        gap: 32px;
+    }
+
+    .courses-grid {
+        gap: 22px;
+    }
+}
+
+/* --- Tablet View (<= 900px, covers 768px) --- */
+@media (max-width: 900px) {
+    .hero,
+    .about-section,
+    .features-section,
+    .courses-section,
+    .register-section {
+        padding: 64px 0;
+    }
+
+    /* Navbar fits smaller screens cleanly */
+    .nav-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    /* Stack Hero vertically */
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 32px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-media {
+        width: 100%;
+    }
+
+    .hero-banner {
+        height: 300px;
+    }
+
+    /* Stack About Us vertically */
+    .about-layout {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .about-media {
+        width: 100%;
+    }
+
+    .about-image {
+        height: 320px;
+    }
+
+    /* Courses: 2 columns on tablet */
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+    }
+
+    .register-card {
+        padding: 28px;
+    }
+}
+
+/* --- Mobile View (<= 600px, covers 425px & 375px) --- */
+@media (max-width: 600px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .hero,
+    .intro-section,
+    .about-section,
+    .features-section,
+    .courses-section,
+    .register-section {
+        padding: 48px 0;
+    }
+
+    /* Compact Navbar */
+    .brand-logo {
+        width: 46px;
+        height: 46px;
+    }
+
+    .brand-name {
+        font-size: 1.1rem;
+    }
+
+    .nav-links {
+        gap: 10px 16px;
+    }
+
+    .nav-link {
+        font-size: 0.9rem;
+    }
+
+    .btn-login {
+        padding: 7px 16px;
+        font-size: 0.88rem;
+    }
+
+    /* Scaled Typography */
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-description {
+        font-size: 0.96rem;
+        margin-bottom: 24px;
+    }
+
+    .section-header {
+        margin-bottom: 28px;
+    }
+
+    .section-header h2 {
+        font-size: 1.75rem;
+    }
+
+    .about-content h3 {
+        font-size: 1.35rem;
+    }
+
+    /* Full-width Hero CTA buttons */
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .hero-banner {
+        height: 220px;
+    }
+
+    /* Stack Mission & Vision cards */
+    .mission-vision {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .about-image {
+        height: 240px;
+    }
+
+    /* Features: full width on mobile */
+    .feature-card {
+        flex: 1 1 100%;
+        padding: 22px 18px;
+    }
+
+    /* Courses: 1 column on mobile */
+    .courses-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .course-body {
+        padding: 20px;
+    }
+
+    .course-meta {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .course-footer {
+        flex-wrap: wrap;
+    }
+
+    /* Registration Form fits mobile width */
+    .register-card {
+        padding: 20px 16px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .btn-submit,
+    .btn-reset {
+        width: 100%;
+    }
+}
+
+/* --- Small Mobile Polish (<= 390px, for 375px) --- */
+@media (max-width: 390px) {
+    .hero-title {
+        font-size: 1.75rem;
+    }
+
+    .brand-name {
+        font-size: 1rem;
+    }
+
+    .course-price {
+        font-size: 1.2rem;
+    }
+
+    .btn-enroll {
+        padding: 8px 14px;
+        font-size: 0.84rem;
+    }
+}
