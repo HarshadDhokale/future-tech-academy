@@ -534,3 +534,231 @@ img {
     border-color: var(--accent);
     transform: translateY(-2px);
 }
+
+/* ================================
+   Assignment 5: Student Registration
+   ================================ */
+.register-section {
+    padding: 5rem 0;
+    background: linear-gradient(180deg, #f8faf9 0%, #eef5f2 100%);
+}
+
+.register-card {
+    max-width: 860px;
+    margin: 2.5rem auto 0;
+    background: #ffffff;
+    border: 1px solid rgba(15, 118, 110, 0.16);
+    border-top: 4px solid #0f766e;
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: 0 14px 36px rgba(15, 45, 42, 0.08);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    min-width: 0;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label,
+.group-label {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #132a27;
+}
+
+.required {
+    color: #d97706;
+}
+
+.registration-form input[type="text"],
+.registration-form input[type="email"],
+.registration-form input[type="tel"],
+.registration-form input[type="password"],
+.registration-form input[type="date"],
+.registration-form input[type="file"],
+.registration-form select,
+.registration-form textarea {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.78rem 1rem;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: #1f2937;
+    background-color: #f9fbfb;
+    border: 1.5px solid #d1dfd9;
+    border-radius: 10px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.registration-form input:focus,
+.registration-form select:focus,
+.registration-form textarea:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: #0f766e;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.16);
+}
+
+.registration-form input[type="file"] {
+    padding: 0.55rem 0.75rem;
+    cursor: pointer;
+}
+
+.registration-form input[type="file"]::file-selector-button {
+    padding: 0.4rem 0.85rem;
+    margin-right: 0.75rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #0f766e;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.registration-form input[type="file"]::file-selector-button:hover {
+    background-color: #115e59;
+}
+
+.registration-form textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* Radio & Checkbox */
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding-top: 0.2rem;
+}
+
+.radio-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 0.9rem;
+    background: #f4f8f6;
+    border: 1px solid #d1dfd9;
+    border-radius: 8px;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.radio-option:hover {
+    border-color: #0f766e;
+    background: #eaf4f1;
+}
+
+.radio-option label {
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.radio-option input[type="radio"],
+.checkbox-option input[type="checkbox"] {
+    accent-color: #0f766e;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.form-checkbox {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid #e5eeea;
+}
+
+.checkbox-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    line-height: 1.5;
+}
+
+.checkbox-option label {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #4b5563;
+    cursor: pointer;
+}
+
+.checkbox-option input[type="checkbox"] {
+    margin-top: 0.2rem;
+    flex-shrink: 0;
+}
+
+/* Buttons */
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.75rem;
+}
+
+.btn-submit {
+    flex: 1;
+    padding: 0.9rem 1.75rem;
+    background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(15, 118, 110, 0.28);
+}
+
+.btn-reset {
+    padding: 0.9rem 1.5rem;
+    background: transparent;
+    color: #374151;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-reset:hover {
+    background: #f3f4f6;
+    border-color: #94a3b8;
+}
+
+/* Mobile Fit (no horizontal scroll) */
+@media (max-width: 700px) {
+    .register-card {
+        padding: 1.4rem;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .btn-submit,
+    .btn-reset {
+        width: 100%;
+    }
+}

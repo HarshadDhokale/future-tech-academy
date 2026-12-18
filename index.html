@@ -286,6 +286,114 @@
                 </div>
             </div>
         </section>
+
+        <!-- Student Registration Section -->
+        <section id="register" class="register-section">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="section-tag">Admissions Open</span>
+                    <h2>Student Registration</h2>
+                    <p class="section-subtitle">
+                        Complete the form below to register for your preferred course at FutureTech Academy.
+                    </p>
+                </div>
+
+                <div class="register-card">
+                    <form action="#" method="POST" enctype="multipart/form-data" class="registration-form">
+                        <div class="form-grid">
+                            <!-- Full Name -->
+                            <div class="form-group">
+                                <label for="fullName">Full Name <span class="required">*</span></label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" minlength="3" maxlength="60" required>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="form-group">
+                                <label for="email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" maxlength="80" required>
+                            </div>
+
+                            <!-- Mobile Number -->
+                            <div class="form-group">
+                                <label for="mobile">Mobile Number <span class="required">*</span></label>
+                                <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" pattern="[0-9]{10}" minlength="10" maxlength="10" required>
+                            </div>
+
+                            <!-- Password -->
+                            <div class="form-group">
+                                <label for="password">Password <span class="required">*</span></label>
+                                <input type="password" id="password" name="password" placeholder="Minimum 8 characters" minlength="8" maxlength="32" required>
+                            </div>
+
+                            <!-- Date of Birth -->
+                            <div class="form-group">
+                                <label for="dob">Date of Birth <span class="required">*</span></label>
+                                <input type="date" id="dob" name="dob" required>
+                            </div>
+
+                            <!-- Course Selection -->
+                            <div class="form-group">
+                                <label for="course">Select Course <span class="required">*</span></label>
+                                <select id="course" name="course" required>
+                                    <option value="" disabled selected>Choose a course</option>
+                                    <option value="fullstack">Full Stack Development</option>
+                                    <option value="datascience">Data Science</option>
+                                    <option value="python">Python Programming</option>
+                                    <option value="java">Java Development</option>
+                                    <option value="uiux">UI/UX Design</option>
+                                    <option value="ai">Artificial Intelligence</option>
+                                </select>
+                            </div>
+
+                            <!-- Gender -->
+                            <div class="form-group">
+                                <span class="group-label">Gender <span class="required">*</span></span>
+                                <div class="radio-group">
+                                    <div class="radio-option">
+                                        <input type="radio" id="genderMale" name="gender" value="male" required>
+                                        <label for="genderMale">Male</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" id="genderFemale" name="gender" value="female">
+                                        <label for="genderFemale">Female</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" id="genderOther" name="gender" value="other">
+                                        <label for="genderOther">Other</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Resume Upload -->
+                            <div class="form-group">
+                                <label for="resume">Resume Upload (PDF/DOC) <span class="required">*</span></label>
+                                <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                            </div>
+
+                            <!-- Address -->
+                            <div class="form-group full-width">
+                                <label for="address">Address <span class="required">*</span></label>
+                                <textarea id="address" name="address" rows="3" placeholder="Enter your complete address" minlength="10" maxlength="250" required></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Terms and Conditions -->
+                        <div class="form-checkbox">
+                            <div class="checkbox-option">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <label for="terms">I accept the terms and conditions and confirm that the information provided is accurate.</label>
+                            </div>
+                        </div>
+
+                        <!-- Submit & Reset Buttons -->
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-submit">Submit Registration</button>
+                            <button type="reset" class="btn btn-reset">Reset Form</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
         
         
     </main>
