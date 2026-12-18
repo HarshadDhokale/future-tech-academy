@@ -1,41 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-            <title>Future Tech Academy</title>
-    </head>
-    <body>
-        <main>
-            <img src="logo.png" alt="Future Tech Academy Logo" width="200" height="200">
-            <h1>Welcome to Future Tech Academy</h1>
-            <!--Paragraph introducing the academy and explaining what students can learn there. -->
-            <p>Future Tech Academy is a leading institution dedicated to providing cutting-edge education in technology and innovation. Our students gain hands-on experience in areas such as artificial intelligence, cybersecurity, software development, and more. Join us to unlock your potential and shape the future of technology!</p>
-        
-            <nav>
-                <a href="#home">Home</a> |
-                <a href="#about">About</a> |
-                <a href="#courses">Courses</a> |
-                <a href="#contact">Contact</a>
-            </nav>
-            <section>
-                <h2>Why Choose Us?</h2>
-                <ul>
-                    <li>Expert faculty with real-world experience</li>
-                    <li>State-of-the-art facilities and equipment</li>
-                    <li>Small class sizes for personalized attention</li>
-                    <li>Strong industry connections and job placement support</li>
-                    <li>Flexible scheduling to accommodate different needs</li>
+<head>
+    <meta charset="UTF-8">
+    <title>FutureTech Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="brand">
+                <img src="images/logo.png" alt="FutureTech Academy Logo" class="brand-logo">
+                <span class="brand-name">FutureTech Academy</span>
+            </a>
+
+            <nav class="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#courses" class="nav-link">Courses</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
+            </nav>
 
-                <ol>
-                    <li>Introduction to Python Programming</li>
-                    <li>Web Development with React</li>
-                    <li>Data Science and Machine Learning</li>
-                    <li>Cloud Computing Fundamentals</li>
-                    <li>Mobile App Development</li>
+            <a href="#register" class="btn btn-login">Login</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">House of Modern Technology</span>
+                    <h1 class="hero-title">Build Your Future With Technology</h1>
+                    <p class="hero-description">
+                        FutureTech Academy equips aspiring engineers and creators with practical, industry-ready skills in software development, data science, design, and artificial intelligence through structured mentorship and real-world projects.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#courses" class="btn btn-primary">Explore Courses</a>
+                        <a href="#register" class="btn btn-secondary">Join Now</a>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <img src="images/banner.png" alt="Students learning modern technology at FutureTech Academy" class="hero-banner">
+                </div>
+            </div>
+        </section>
+
+        <!-- Retained Assignment 1 Sections (will be upgraded in Assignments 3 & 4) -->
+        <section id="about" class="intro-section">
+            <div class="container">
+                <h2>Welcome to FutureTech Academy</h2>
+                <p>
+                    FutureTech Academy is a modern technology training institute dedicated to helping students build strong, job-ready skills. Through structured programs and guided practice, learners can master web development, programming languages, data science, UI/UX design, and artificial intelligence to prepare for real-world tech careers.
+                </p>
+
+                <h3>Why Choose Us?</h3>
+                <ul class="basic-list">
+                    <li>Learn from experienced industry trainers and mentors</li>
+                    <li>Hands-on practical learning with real-world projects</li>
+                    <li>Up-to-date curriculum focused on in-demand technologies</li>
+                    <li>Dedicated career guidance and placement support</li>
+                    <li>Recognized course completion certification</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="courses" class="intro-section">
+            <div class="container">
+                <h2>Courses We Offer</h2>
+                <ol class="basic-list">
+                    <li>Full Stack Development</li>
+                    <li>Data Science</li>
+                    <li>Python Programming</li>
+                    <li>Java Development</li>
+                    <li>UI/UX Design</li>
+                    <li>Artificial Intelligence</li>
                 </ol>
+            </div>
+        </section>
+    </main>
 
-            
-            </section>
-        </main>
-    </body>
+</body>
 </html>
